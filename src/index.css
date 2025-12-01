@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@theme {
+  /* Brand Identity Color Palette */
+  --color-brand-deep: #1a1447;
+  --color-brand-core: #4F46E5;
+  --color-brand-surface: #262058;
+  --color-trust-cyan: #06b6d4;
+  --color-trust-glow: #00D4FF;
+  --color-success: #10b981;
+
+  /* Typography */
+  --font-family-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-smoothing: antialiased;
+  --font-feature-settings: normal;
+
+  /* Base Colors */
+  --color-background: #F8FAFC;
+  --color-text-heading: #0f172a;
+  --color-text-muted: #64748b;
+}
+
+/* Base Styles */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  background-color: var(--color-background);
+  color: var(--color-text-heading);
+}
+
+/* Custom Utility Classes */
+.glass-panel {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark-dashboard-surface {
+  background: radial-gradient(
+    circle at top center,
+    var(--color-brand-surface),
+    var(--color-brand-deep)
+  );
+}
